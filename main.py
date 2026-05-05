@@ -8,6 +8,12 @@ import zero_hid
 from zero_hid import keyboard
 
 
+"""
+add a way to stream the keyboard directly to a diff pc over hid but still being able to use it on this platform
+ 
+
+"""
+
 # Log file creation on system start up
 log_file = "testlog.txt"                                #change later to real log file
 handler = RotatingFileHandler(log_file, maxBytes=0, backupCount=10)  #maxBytes = 0 means there's no limit and the rollover will always happen if the system restarts but never if hits a byte limit
